@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    },
+    "cases": [
+      {
+        "when": ["watch"],
+        "model": {
+          "type": "minecraft:model",
+          "model": "cp2:item/interuniverse_watch"
+        }
+      }
+    ]
+  }
+}
