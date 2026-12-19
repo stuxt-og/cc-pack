@@ -88,5 +88,11 @@
     "sounds": [
       "shepot2"
     ]
+  },
+  "tp": {
+    "category": "master",
+    "sounds": [
+      "tp"
+    ]
   }
 }

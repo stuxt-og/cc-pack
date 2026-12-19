@@ -1,0 +1,98 @@
+{
+  "krirdushi": {
+    "category": "master",
+    "sounds": [
+      "krirdushi"
+    ]
+  },
+  "alarm1": {
+    "category": "master",
+    "sounds": [
+      "alarm1"
+    ]
+  },
+  "ambientlor": {
+    "category": "master",
+    "sounds": [
+      "ambientlor"
+    ]
+  },
+  "alarmnuke": {
+    "category": "master",
+    "sounds": [
+      "alarmnuke"
+    ]
+  },
+  "lore_scene": {
+    "category": "master",
+    "sounds": [
+      "lore_scene"
+    ]
+  },
+  "inoplanetyane": {
+    "category": "master",
+    "sounds": [
+      "inoplanetyane"
+    ]
+  },
+  "paradise": {
+    "category": "master",
+    "sounds": [
+      "paradise"
+    ]
+  },
+  "vibromation": {
+    "category": "master",
+    "sounds": [
+      "vibromation"
+    ]
+  },
+  "valeramania": {
+    "category": "master",
+    "sounds": [
+      "valeramania"
+    ]
+  },
+  "shepot1": {
+    "category": "master",
+    "sounds": [
+      "shepot1"
+    ]
+  },
+  "skrimer1": {
+    "category": "master",
+    "sounds": [
+      "skrimer1"
+    ]
+  },
+  "boom1": {
+    "category": "master",
+    "sounds": [
+      "boom1"
+    ]
+  },
+  "boom2": {
+    "category": "master",
+    "sounds": [
+      "boom2"
+    ]
+  },
+  "valeramania2": {
+    "category": "master",
+    "sounds": [
+      "valeramania2"
+    ]
+  },
+  "shepot2": {
+    "category": "master",
+    "sounds": [
+      "shepot2"
+    ]
+  },
+  "tp": {
+    "category": "master",
+    "sounds": [
+      "tp"
+    ]
+  }
+}
